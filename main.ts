@@ -1,11 +1,15 @@
 // The World Today — one picture of the world's news of Thursday 3 December 2026.
 //
 // The entry is the finished front page in entry.png beside this file: a masthead
-// naming the day, the Ukraine strikes as the lead story, and six labelled panels
-// (Nepal's flood toll, the Hormuz tanker fire and Riyadh, Nvidia's Senate
-// hearing, the record-hot November, India's parliament vote, the Epstein files
-// act). The artwork was drawn as text-free illustration panels and every word
-// was typeset programmatically, so no letter on the page can be garbled.
+// naming the day, the Ukraine strikes as the lead story (with the Obolon
+// shopping centre, the damaged German embassy and the Kharkiv bus-station
+// strike in its standfirst), six labelled panels (Nepal's flood toll, the
+// Hormuz tanker fire and Riyadh, Nvidia's Senate hearing, the record-hot
+// November, India's parliament vote, the Epstein files act), a Gaza strip on
+// the winter storms flooding the tent camps, and a markets ticker band with
+// the day's reported Wall Street figures. The artwork was drawn as text-free
+// illustration panels and every word was typeset programmatically, so no
+// letter on the page can be garbled.
 //
 // This program's whole job is to deliver that page: it copies entry.png to
 // /output/entry.png (MAKEFUN_OUTPUT_DIR stands in for /output locally) and
