@@ -1,15 +1,23 @@
 // The World Today — one picture of the world's news of Thursday 3 December 2026.
 //
-// The entry is the finished front page in entry.png beside this file: a masthead
-// naming the day, the Ukraine strikes as the lead story (with the Obolon
-// shopping centre, the damaged German embassy and the Kharkiv bus-station
-// strike in its standfirst), six labelled panels (Nepal's flood toll, the
-// Hormuz tanker fire and Riyadh, Nvidia's Senate hearing, the record-hot
-// November, India's parliament vote, the Epstein files act), a Gaza strip on
-// the winter storms flooding the tent camps, and a markets ticker band with
-// the day's reported Wall Street figures. The artwork was drawn as text-free
-// illustration panels and every word was typeset programmatically, so no
-// letter on the page can be garbled.
+// The entry is the finished front page in entry.png beside this file, rebuilt
+// for round 3 as a classic broadsheet front page carrying an infographic's
+// density: a serif nameplate and the day's date, a THURSDAY IN NUMBERS strip
+// (25 killed in Ukraine, 224 feared dead off Mauritania, November 2°C+ above
+// pre-industrial, Europa Clipper's 20:14 UTC closest approach, Nepal's 5,366
+// toll, 19 million acutely hungry in Sudan, the Nasdaq's −0.45%), and the
+// Ukraine strikes as the dominant lead (Obolon shopping centre, the damaged
+// German embassy, the Kharkiv bus-station strike). Fourteen numbered stories
+// follow: Kim Jong Un ending his China state visit, the Mauritania boat
+// disaster, Nepal's declared-dead flood missing, the Hormuz tanker fire,
+// Iran's vow to break the US naval blockade, Europa Clipper's Earth flyby,
+// the record-hot November, Japan rejecting China's East China Sea claims,
+// Gaza's flooded tents, India's parliament vote, the Epstein files act,
+// Salvadoran troops in Haiti and the UN famine warning — plus a WHERE IT
+// HAPPENED map with pins matching the story numbers, an ALSO ON THURSDAY
+// strip, and a markets band with the day's reported Wall Street figures.
+// The artwork was drawn as text-free illustration panels and every word was
+// typeset programmatically, so no letter on the page can be garbled.
 //
 // This program's whole job is to deliver that page: it copies entry.png to
 // /output/entry.png (MAKEFUN_OUTPUT_DIR stands in for /output locally) and
